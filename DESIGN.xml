@@ -36,7 +36,7 @@
   - Entry 1 (Co-first Preprint):
     - Title: TiSAM: fusing spatial and histopathology foundation models for whole-slide image segmentation
     - Authors: **Ding, Z.\***, Dequiedt, L.\*, Forjaz, M., et al. (2026). (*Co-first authors)
-    - Venue &amp; Status: bioRxiv v1 (Preprint · Under Review at Nature Communications)
+    - Venue &amp; Status: bioRxiv v1 (Preprint)
     - Summary: Fuses frozen SAM3 spatial and UNI2-h pathology encoders via multiscale spatially gated fusion and a query-based decoder; achieves 93.3% macro-F1 on held-out human pancreas with 5 annotated training WSIs (vs. 86.1% DeepLabV3+), 89.18% overall / 80.41% macro-Dice on hidden-label BEETLE, and 88.6% class-balanced accuracy on 52-class MegaMouse; integrated into CODAvision.
     - Links:
       - bioRxiv: https://www.biorxiv.org/content/10.64898/2026.10.16.759688v1

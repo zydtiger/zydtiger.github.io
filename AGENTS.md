@@ -32,7 +32,7 @@
 ### Key Components
 1. **Sticky Navbar:** Brand `<zydtiger />`, `$ publications`, `$ experience`, `$ projects`, and direct `resume.pdf ↗` link.
 2. **Hero Section (`#hero`):** Split desktop layout (headshot + identity/affiliation, computational pathology & biomedical AI positioning, research interest pills, terminal command links including `assets/ZhiyuanDing_resume.pdf`, clean Google Scholar, GitHub, LinkedIn, and Email).
-3. **Publications (`#publications`):** TiSAM co-first bioRxiv v1 preprint (under review at *Nature Communications*, with bioRxiv, `Kiemen-Lab/tisam`, and `CODAvision` links) and peer-reviewed IncontiMend patent review (*Translational Andrology and Urology*, 2024).
+3. **Publications (`#publications`):** TiSAM co-first bioRxiv v1 preprint (with bioRxiv, `Kiemen-Lab/tisam`, and `CODAvision` links) and peer-reviewed IncontiMend patent review (*Translational Andrology and Urology*, 2024).
 4. **Experience & Education (`#experience`):** JHU Education card + 2-column timeline covering Kiemen Lab, Intuitive-Fosun R&D, Leo Cancer Care R&D, and JHU IT (Semester.ly).
 5. **Project Highlights (`#projects`):**
    - **Lead Flagship Card:** `tisam_wsi_segmentation` (2-column split card with `object-fit: contain` figure carousel using `assets/tisam/architecture.png`, `megamouse_mosaic.png`, and `codavision_viewer.png`, verified benchmark strip, and bioRxiv/GitHub/CODAvision links).
