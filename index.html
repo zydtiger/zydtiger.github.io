@@ -3,384 +3,1095 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>zydtiger | Portfolio</title>
+    <title>Zhiyuan (Tiger) Ding | Computational Pathology &amp; Biomedical AI</title>
+    <meta
+      name="description"
+      content="Zhiyuan (Tiger) Ding — B.S./M.S. candidate in Biomedical Engineering (CS Minor) at Johns Hopkins University and Kiemen Lab researcher focusing on computational pathology, multimodal biomedical AI, and ML systems."
+    />
+    <meta property="og:title" content="Zhiyuan (Tiger) Ding | Computational Pathology &amp; Biomedical AI" />
+    <meta
+      property="og:description"
+      content="Computational pathology &amp; multimodal biomedical AI researcher at Johns Hopkins University (Kiemen Lab). Co-first author of TiSAM and builder of open-source ML and developer systems."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://zydtiger.github.io/" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='%2360a5fa'%3E%24_%3C/text%3E%3C/svg%3E"
+    />
     <link rel="stylesheet" href="index.css" />
   </head>
   <body>
-    <!-- Navigation / Header (Minimal) -->
-    <nav class="navbar">
-      <div class="container">
-        <span class="logo">&lt;zydtiger /&gt;</span>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="navbar" aria-label="Primary">
+      <div class="container nav-inner">
+        <a href="#hero" class="logo">&lt;zydtiger /&gt;</a>
+        <div class="nav-links">
+          <a href="#publications" class="nav-link"><span class="prompt">$</span> publications</a>
+          <a href="#experience" class="nav-link"><span class="prompt">$</span> experience</a>
+          <a href="#projects" class="nav-link"><span class="prompt">$</span> projects</a>
+          <a
+            href="assets/ZhiyuanDing_resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-link nav-resume"
+            >resume.pdf ↗</a
+          >
+        </div>
       </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header id="hero" class="section scroll-reveal">
-      <div class="container hero-content">
-        <div class="profile-frame">
-          <img src="assets/headshot.jpg" alt="Profile" class="profile-pic" />
-        </div>
-        <h1 class="code-title"><span class="prompt">$</span> who_am_i</h1>
-        <p class="bio">
-          // Biomedical Engineer specializing in medical ML/AI applications.<br />
-          // Experience with semantic segmentation in medical CV.<br />
-          // Full-stack Engineer specializing in Creative UI/UX.<br />
-        </p>
-        <div class="terminal-links">
-          <a
-            href="https://linkedin.com/in/tigerding"
-            target="_blank"
-            class="btn-terminal"
-          >
-            <span class="cmd">connect</span> --network linkedin
-          </a>
-          <a
-            href="https://scholar.google.com/citations?user=LairoR8AAAAJ&hl=zh-CN&authuser=1"
-            target="_blank"
-            class="btn-terminal"
-          >
-            <span class="cmd">view</span> --profile google_scholar
-          </a>
-        </div>
-        <div class="scroll-indicator" id="scrollIndicator">
-          <div class="scroll-arrow">↓</div>
-          <div class="scroll-arrow-text">
-            <span class="prompt">$</span> scroll_down
+    <main id="main-content">
+      <!-- Hero / About Section -->
+      <header id="hero" class="section hero-section scroll-reveal">
+        <div class="container hero-layout">
+          <div class="profile-column">
+            <div class="profile-frame">
+              <img
+                src="assets/headshot.jpg"
+                alt="Portrait of Zhiyuan (Tiger) Ding"
+                class="profile-pic"
+              />
+            </div>
+            <p class="hero-location">Baltimore, MD · JHU BME &amp; CS</p>
+          </div>
+
+          <div class="hero-body">
+            <p class="eyebrow"><span class="prompt">$</span> who_am_i</p>
+            <h1 class="hero-name">Zhiyuan &ldquo;Tiger&rdquo; Ding</h1>
+            <p class="hero-affiliation">
+              3+1 B.S./M.S. Candidate in Biomedical Engineering (Minor in CS),
+              <strong>Johns Hopkins University</strong> · Research Assistant,
+              <strong>Kiemen Lab</strong>
+            </p>
+            <p class="bio">
+              I work on <strong>computational pathology</strong> and
+              <strong>multimodal biomedical AI</strong> for precision oncology—combining
+              pathology and spatial foundation models to achieve data-efficient
+              whole-slide tissue segmentation and cross-scanner generalization.
+              Alongside research, I build reproducible ML training infrastructure,
+              scholarly tooling, and native/CLI systems in Python, Rust, Go, and
+              TypeScript.
+            </p>
+
+            <ul class="interest-list" aria-label="Research interests">
+              <li class="interest-pill">Computational Pathology</li>
+              <li class="interest-pill">Multimodal Biomedical AI</li>
+              <li class="interest-pill">Foundation Models</li>
+              <li class="interest-pill">Whole-Slide Imaging</li>
+              <li class="interest-pill">ML Systems</li>
+            </ul>
+
+            <div class="terminal-links">
+              <a
+                href="assets/ZhiyuanDing_resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-terminal btn-terminal-primary"
+              >
+                <span class="cmd">open</span> --file resume.pdf
+              </a>
+              <a
+                href="https://scholar.google.com/citations?user=LairoR8AAAAJ"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-terminal"
+              >
+                <span class="cmd">view</span> --profile scholar
+              </a>
+              <a
+                href="https://github.com/zydtiger"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-terminal"
+              >
+                <span class="cmd">open</span> --org github
+              </a>
+              <a
+                href="https://linkedin.com/in/tigerding"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-terminal"
+              >
+                <span class="cmd">connect</span> --network linkedin
+              </a>
+              <a href="mailto:zding27@jh.edu" class="btn-terminal">
+                <span class="cmd">mail</span> --to zding27@jh.edu
+              </a>
+            </div>
           </div>
         </div>
-      </div>
-    </header>
+      </header>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-      <div class="container">
-        <h2 class="code-title scroll-reveal">
-          <span class="prompt">$</span> project_highlights
-        </h2>
+      <!-- Publications & Preprints Section -->
+      <section id="publications" class="section">
+        <div class="container">
+          <div class="section-header scroll-reveal">
+            <h2 class="code-title"><span class="prompt">$</span> publications</h2>
+            <p class="section-subtitle">
+              Preprints and peer-reviewed publications (* denotes co-first authorship).
+            </p>
+          </div>
 
-        <div class="projects-grid">
-          <!-- Project Card 1 -->
-          <article class="project-card scroll-reveal">
-            <div class="slider" id="slider-1">
-              <div class="slides-container">
-                <div class="slide fade">
-                  <img
-                    src="https://placehold.co/600x300/e2e8f0/1e293b?text=Project+2+Main"
-                    alt="Project 2 A"
-                  />
-                </div>
-                <div class="slide fade">
-                  <img
-                    src="https://placehold.co/600x300/cbd5e1/1e293b?text=Project+2+Detail"
-                    alt="Project 2 B"
-                  />
-                </div>
+          <div class="pub-list">
+            <article class="surface-card pub-card pub-card-featured scroll-reveal">
+              <div class="pub-meta-row">
+                <span class="status-badge status-preprint"
+                  >bioRxiv Preprint · Under Review at Nature Communications</span
+                >
+                <span class="mono-date">Oct 2026</span>
               </div>
-              <div
-                class="slider-arrow prev"
-                onclick="changeSlide(-1, 'slider-1')"
-              >
-                &#10094;
-              </div>
-              <div
-                class="slider-arrow next"
-                onclick="changeSlide(1, 'slider-1')"
-              >
-                &#10095;
-              </div>
-              <div class="dots-container">
-                <span class="dot" onclick="currentSlide(1, 'slider-1')"></span>
-                <span class="dot" onclick="currentSlide(2, 'slider-1')"></span>
-              </div>
-            </div>
-            <div class="card-content">
-              <h3>segmentation_medical_ai</h3>
-              <p>
-                Interactive tool to map and explore social network connections
-                using force-directed graphs.
+              <h3 class="pub-title">
+                <a
+                  href="https://www.biorxiv.org/content/10.64898/2026.10.16.759688v1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="pub-title-link"
+                >
+                  TiSAM: fusing spatial and histopathology foundation models for
+                  whole-slide image segmentation
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Ding, Z.*</strong>, Dequiedt, L.*, Forjaz, M., et al. (2026).
+                <em>bioRxiv</em> v1, doi:10.64898/2026.10.16.759688.
               </p>
-              <div class="tags">
-                <span class="tag">Vue.js</span>
-                <span class="tag">WebGL</span>
-                <span class="tag">GraphQL</span>
+              <p class="pub-summary">
+                Fuses frozen SAM3 spatial features and UNI2-h pathology embeddings via
+                multiscale spatially gated fusion and a query-based decoder. Achieves
+                <strong>93.3% macro-F1</strong> on held-out human pancreas using 5
+                annotated training WSIs (vs. 86.1% DeepLabV3+),
+                <strong>89.18% overall / 80.41% macro-Dice</strong> on the hidden-label
+                BEETLE test set, and <strong>88.6% class-balanced accuracy</strong> on
+                52-class MegaMouse; evaluated across 8 slide scanners and integrated into
+                CODAvision.
+              </p>
+              <div class="action-links">
+                <a
+                  href="https://www.biorxiv.org/content/10.64898/2026.10.16.759688v1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="pill-link pill-link-accent"
+                  >bioRxiv Preprint ↗</a
+                >
+                <a
+                  href="https://github.com/Kiemen-Lab/tisam"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="pill-link"
+                  >GitHub (TiSAM) ↗</a
+                >
+                <a
+                  href="https://github.com/Kiemen-Lab/CODAvision"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="pill-link"
+                  >CODAvision ↗</a
+                >
               </div>
-            </div>
-          </article>
+            </article>
 
-          <!-- Project Card 2: Incontimend -->
-          <article class="project-card scroll-reveal">
-            <div class="slider" id="slider-2">
-              <div class="slides-container">
-                <div class="slide fade">
-                  <img src="assets/dt/poster.png" alt="Design Day Poster" />
-                </div>
-                <div class="slide fade">
-                  <img src="assets/dt/team.jpg" alt="Team Photo" />
-                </div>
-                <div class="slide fade">
-                  <img src="assets/dt/mosaic.png" alt="Team Mosaic" />
-                </div>
+            <article class="surface-card pub-card scroll-reveal">
+              <div class="pub-meta-row">
+                <span class="status-badge status-published"
+                  >Peer-Reviewed · Translational Andrology and Urology</span
+                >
+                <span class="mono-date">Aug 2024</span>
               </div>
-              <div
-                class="slider-arrow prev"
-                onclick="changeSlide(-1, 'slider-2')"
-              >
-                &#10094;
-              </div>
-              <div
-                class="slider-arrow next"
-                onclick="changeSlide(1, 'slider-2')"
-              >
-                &#10095;
-              </div>
-              <div class="dots-container">
-                <span class="dot" onclick="currentSlide(1, 'slider-2')"></span>
-                <span class="dot" onclick="currentSlide(2, 'slider-2')"></span>
-                <span class="dot" onclick="currentSlide(3, 'slider-2')"></span>
-              </div>
-            </div>
-            <div class="card-content">
-              <h3>
+              <h3 class="pub-title">
                 <a
                   href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11399061/"
                   target="_blank"
-                  class="project-link"
-                  >incontimend_design_team</a
+                  rel="noopener noreferrer"
+                  class="pub-title-link"
                 >
+                  Narrative patent review of penile clamp, artificial urinary sphincter,
+                  and sling innovation in the management of male stress urinary
+                  incontinence
+                </a>
               </h3>
-              <p>
-                Novel medical device for male stress urinary incontinence.
-                Prototyped 5 pressure system designs with Fusion 360, tested 10+
-                fabrics including bamboo and spandex. Published patent review on
-                Translational Andrology and Urology.
+              <p class="pub-authors">
+                Sadlowski, A. J., Shaik, A. S., Chen, C. Y., Liu, C., Wu, E. Y., Chan, C.
+                H. R., Goyal, T., <strong>Ding, Z.</strong>, &amp; Cohen, A. J. (2024).
+                <em>Translational Andrology and Urology</em>, 13(8), 1602–1617.
               </p>
-              <div class="tags">
-                <span class="tag">3D Printing</span>
-                <span class="tag">Fusion 360</span>
-                <span class="tag">Fabric Prototyping</span>
-                <span class="tag">Patent Research</span>
-                <span class="tag">FDA Compliance</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project Card 3: B-Player -->
-          <article class="project-card scroll-reveal">
-            <div class="slider" id="slider-3">
-              <div class="slides-container">
-                <div class="slide fade">
-                  <img
-                    src="https://raw.githubusercontent.com/zydtiger/b-player/v0.1.0/demo/0.1.0/library.png"
-                    alt="B-Player Library View"
-                  />
-                </div>
-                <div class="slide fade">
-                  <img
-                    src="https://raw.githubusercontent.com/zydtiger/b-player/v0.1.0/demo/0.1.0/playlist.png"
-                    alt="B-Player Playlist View"
-                  />
-                </div>
-                <div class="slide fade">
-                  <img
-                    src="https://raw.githubusercontent.com/zydtiger/b-player/v0.1.0/demo/0.1.0/queue.png"
-                    alt="B-Player Play Queue"
-                  />
-                </div>
-              </div>
-              <div
-                class="slider-arrow prev"
-                onclick="changeSlide(-1, 'slider-3')"
-              >
-                &#10094;
-              </div>
-              <div
-                class="slider-arrow next"
-                onclick="changeSlide(1, 'slider-3')"
-              >
-                &#10095;
-              </div>
-              <div class="dots-container">
-                <span class="dot" onclick="currentSlide(1, 'slider-3')"></span>
-                <span class="dot" onclick="currentSlide(2, 'slider-3')"></span>
-                <span class="dot" onclick="currentSlide(3, 'slider-3')"></span>
-              </div>
-            </div>
-            <div class="card-content">
-              <h3>
+              <div class="action-links">
                 <a
-                  href="https://github.com/zydtiger/b-player"
+                  href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11399061/"
                   target="_blank"
-                  class="project-link"
-                  >music_player_electron_app</a
+                  rel="noopener noreferrer"
+                  class="pill-link"
+                  >PubMed Central ↗</a
                 >
-              </h3>
-              <p>
-                Desktop music player with library management, playlist support,
-                and seamless music importing from web sources. Features
-                grid/list views, smart playlists, and queue management.
-              </p>
-              <div class="tags">
-                <span class="tag">Electron</span>
-                <span class="tag">React</span>
-                <span class="tag">TypeScript</span>
-                <span class="tag">Redux</span>
-                <span class="tag">SQLite</span>
-                <span class="tag">Tailwind</span>
               </div>
-            </div>
-          </article>
-
-          <!-- Project Card 4: LearnForge -->
-          <article class="project-card scroll-reveal">
-            <div class="slider" id="slider-4">
-              <div class="slides-container">
-                <div class="slide fade">
-                  <img
-                    src="https://raw.githubusercontent.com/zydtiger/LearnForge/dev/.github/tree-view-demo.png"
-                    alt="LearnForge Tree View"
-                  />
-                </div>
-                <div class="slide fade">
-                  <img
-                    src="https://raw.githubusercontent.com/zydtiger/LearnForge/dev/.github/list-view-demo.png"
-                    alt="LearnForge List View"
-                  />
-                </div>
-                <div class="slide fade">
-                  <img
-                    src="https://raw.githubusercontent.com/zydtiger/LearnForge/dev/.github/note-view-demo.png"
-                    alt="LearnForge Note View"
-                  />
-                </div>
-              </div>
-              <div
-                class="slider-arrow prev"
-                onclick="changeSlide(-1, 'slider-4')"
-              >
-                &#10094;
-              </div>
-              <div
-                class="slider-arrow next"
-                onclick="changeSlide(1, 'slider-4')"
-              >
-                &#10095;
-              </div>
-              <div class="dots-container">
-                <span class="dot" onclick="currentSlide(1, 'slider-4')"></span>
-                <span class="dot" onclick="currentSlide(2, 'slider-4')"></span>
-                <span class="dot" onclick="currentSlide(3, 'slider-4')"></span>
-              </div>
-            </div>
-            <div class="card-content">
-              <h3>
-                <a
-                  href="https://github.com/zydtiger/LearnForge"
-                  target="_blank"
-                  class="project-link"
-                  >knowledge_tree_tauri_app</a
-                >
-              </h3>
-              <p>
-                Learning Goal Management and Logging App with a captivating
-                "skill tree" interface. Features goal management, progress
-                logging with markdown support, and category-based organization.
-              </p>
-              <div class="tags">
-                <span class="tag">Tauri</span>
-                <span class="tag">React</span>
-                <span class="tag">TypeScript</span>
-                <span class="tag">Vite</span>
-                <span class="tag">Ant Design</span>
-                <span class="tag">Electron</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project Card 5: YoClaw -->
-          <article class="project-card scroll-reveal">
-            <div class="slider" id="slider-5">
-              <div class="slides-container">
-                <div class="slide fade">
-                  <img
-                    src="assets/yoclaw_arxiv.png"
-                    alt="YoClaw ArXiv Preview"
-                  />
-                </div>
-              </div>
-            </div>
-            <div class="card-content">
-              <h3>
-                <a
-                  href="https://github.com/zydtiger/yoclaw"
-                  target="_blank"
-                  class="project-link"
-                  >yoclaw_agent</a
-                >
-              </h3>
-              <p>
-                Telegram-first LLM agent written in Rust with
-                OpenAI-compatible chat and embedding backends, tool calling, a
-                persistent task queue, and semantic memory stored in SQLite
-                with sqlite-vec.
-              </p>
-              <div class="tags">
-                <span class="tag">AI Agent</span>
-                <span class="tag">Skill</span>
-                <span class="tag">Automation</span>
-                <span class="tag">Integration</span>
-                <span class="tag">Bot</span>
-                <span class="tag">SQLite</span>
-                <span class="tag">RAG</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project Card 6: Hyperliquid CLI -->
-          <article class="project-card scroll-reveal">
-            <div class="slider" id="slider-6">
-              <div class="slides-container">
-                <div class="slide fade">
-                  <img
-                    src="assets/pnl_tui.png"
-                    alt="Hyperliquid CLI PnL TUI Demo"
-                  />
-                </div>
-              </div>
-            </div>
-            <div class="card-content">
-              <h3>
-                <a
-                  href="https://github.com/zydtiger/hyperliquid-cli"
-                  target="_blank"
-                  class="project-link"
-                  >hyperliquid_cli</a
-                >
-              </h3>
-              <p>
-                Comprehensive Hyperliquid trading system with both CLI and REST
-                API interfaces for executing smart orders, monitoring positions
-                and balances, and managing trading workflows through an
-                interactive terminal experience.
-              </p>
-              <div class="tags">
-                <span class="tag">Hyperliquid SDK</span>
-                <span class="tag">Python</span>
-                <span class="tag">FastAPI</span>
-                <span class="tag">CLI</span>
-                <span class="tag">TUI</span>
-                <span class="tag">Trading Tools</span>
-              </div>
-            </div>
-          </article>
+            </article>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <!-- Experience & Education Section -->
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-header scroll-reveal">
+            <h2 class="code-title"><span class="prompt">$</span> experience</h2>
+            <p class="section-subtitle">
+              Academic training, biomedical AI research, medical imaging hardware/software,
+              and production engineering.
+            </p>
+          </div>
+
+          <!-- Education Card -->
+          <article class="surface-card edu-card scroll-reveal">
+            <div class="exp-header">
+              <div>
+                <span class="edu-kicker">Education</span>
+                <h3 class="exp-org">Johns Hopkins University</h3>
+                <p class="exp-role">
+                  3+1 B.S. &amp; M.S. Candidate in Biomedical Engineering (Biomedical Data
+                  Science) · Minor in Computer Science
+                </p>
+              </div>
+              <div class="exp-aside">
+                <span class="mono-date">Expected May 2027</span>
+                <span class="exp-meta">GPA 3.84 · Dean&rsquo;s List</span>
+              </div>
+            </div>
+            <p class="edu-coursework">
+              <strong>Selected Coursework:</strong> Machine Learning, Computer Vision, NLP:
+              Self-Supervised Models, Advanced Data Science for BME, Foundations of
+              Computational Biology &amp; Bioinformatics, Medical Imaging Systems, Systems
+              Biology of the Cell, Nonlinear Dynamics of Biological Systems.
+            </p>
+          </article>
+
+          <!-- Experience Timeline -->
+          <div class="timeline">
+            <article class="surface-card exp-card scroll-reveal">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-org">Kiemen Lab, JHU School of Medicine</h3>
+                  <p class="exp-role">Research Assistant · PI: Ashley L. Kiemen</p>
+                </div>
+                <div class="exp-aside">
+                  <span class="mono-date">Jun 2024 – Present</span>
+                  <span class="exp-meta">Baltimore, MD</span>
+                </div>
+              </div>
+              <ul class="exp-bullets">
+                <li>
+                  Initiated and built <strong>TiSAM</strong>, fusing SAM3 spatial and UNI2-h
+                  pathology encoders for multiscale, query-based WSI segmentation; led
+                  architectural ablations, 52-class MegaMouse benchmarking, and 8-scanner
+                  consistency evaluation.
+                </li>
+                <li>
+                  Annotated pancreatic tissue and cancer precursors in ImageScope for
+                  pixel-wise CODA supervision, integrated TiSAM into CODAvision, and built
+                  the Mammoth multi-GPU training &amp; job-scheduling pipeline.
+                </li>
+              </ul>
+            </article>
+
+            <article class="surface-card exp-card scroll-reveal">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-org">Intuitive-Fosun R&amp;D</h3>
+                  <p class="exp-role">Software Engineer Intern</p>
+                </div>
+                <div class="exp-aside">
+                  <span class="mono-date">Jul 2025 – Aug 2025</span>
+                  <span class="exp-meta">Shanghai, China</span>
+                </div>
+              </div>
+              <ul class="exp-bullets">
+                <li>
+                  Adapted the SAM2 vision transformer for surgical-instrument segmentation
+                  and tracking in laparoscopic video under overlap and occlusion.
+                </li>
+                <li>
+                  Implemented confidence-gated memory updates and a sliding attention window
+                  with reduced sampling rate, fitting ~30-second clips within a 16 GB GPU
+                  budget.
+                </li>
+              </ul>
+            </article>
+
+            <article class="surface-card exp-card scroll-reveal">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-org">Leo Cancer Care Inc. R&amp;D</h3>
+                  <p class="exp-role">Software Engineer Intern</p>
+                </div>
+                <div class="exp-aside">
+                  <span class="mono-date">Jun 2024 – Aug 2024</span>
+                  <span class="exp-meta">Middleton, WI</span>
+                </div>
+              </div>
+              <ul class="exp-bullets">
+                <li>
+                  Increased CT scanner ring-to-reconstruction bandwidth 10&times; (~20 to
+                  200 Mbps) and contributed to beam-hardening calibration for the Marie CT
+                  system.
+                </li>
+                <li>
+                  Built Python PLC diagnostics, an internal REST service portal, and a PyQt
+                  engineering interface for scanner control and monitoring.
+                </li>
+              </ul>
+            </article>
+
+            <article class="surface-card exp-card scroll-reveal">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-org">JHU IT Department (Semester.ly)</h3>
+                  <p class="exp-role">Full-Stack Software Developer</p>
+                </div>
+                <div class="exp-aside">
+                  <span class="mono-date">Feb 2024 – Present</span>
+                  <span class="exp-meta">Baltimore, MD</span>
+                </div>
+              </div>
+              <ul class="exp-bullets">
+                <li>
+                  Modernizing Semester.ly (Django, React, TypeScript, PostgreSQL) serving
+                  6,000+ undergraduates, alongside GitHub Actions CI/CD, Azure automation,
+                  and Docker deployments.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header scroll-reveal">
+            <h2 class="code-title"><span class="prompt">$</span> project_highlights</h2>
+            <p class="section-subtitle">
+              Research systems, medical device design, and interactive applications. Click
+              any figure to inspect full resolution.
+            </p>
+          </div>
+
+          <!-- Flagship Featured Project: TiSAM -->
+          <article class="project-card project-card-lead scroll-reveal">
+            <div class="slider slider-contain" id="slider-tisam" data-slider>
+              <div class="slides-container">
+                <div class="slide fade">
+                  <img
+                    src="assets/tisam/architecture.png"
+                    alt="Proposed TiSAM architecture fusing SAM3 spatial and pathology foundation encoders"
+                    data-lightbox-caption="TiSAM architecture: frozen SAM3 spatial and UNI2-h pathology encoders with multiscale spatially gated fusion and Mask2Former-style query decoder."
+                  />
+                </div>
+                <div class="slide fade">
+                  <img
+                    src="assets/tisam/megamouse_mosaic.png"
+                    alt="TiSAM whole-slide tissue segmentation mosaic across mouse organs"
+                    data-lightbox-caption="MegaMouse 52-class pan-organ tissue segmentation mosaic across lung, pancreas, colon, and ovary/oviduct."
+                  />
+                </div>
+                <div class="slide fade">
+                  <img
+                    src="assets/tisam/codavision_viewer.png"
+                    alt="CODAvision desktop interface with integrated TiSAM workflow"
+                    data-lightbox-caption="CODAvision integration: end-to-end TiSAM annotation, training, and slide overlay inspection."
+                  />
+                </div>
+              </div>
+              <button
+                type="button"
+                class="slider-arrow prev"
+                data-slider-prev="slider-tisam"
+                aria-label="Previous TiSAM figure"
+              >
+                &#10094;
+              </button>
+              <button
+                type="button"
+                class="slider-arrow next"
+                data-slider-next="slider-tisam"
+                aria-label="Next TiSAM figure"
+              >
+                &#10095;
+              </button>
+              <div class="dots-container" role="tablist" aria-label="TiSAM figures">
+                <button
+                  type="button"
+                  class="dot"
+                  data-slider-dot="slider-tisam"
+                  data-slide-index="1"
+                  aria-label="View TiSAM architecture diagram"
+                ></button>
+                <button
+                  type="button"
+                  class="dot"
+                  data-slider-dot="slider-tisam"
+                  data-slide-index="2"
+                  aria-label="View MegaMouse segmentation mosaic"
+                ></button>
+                <button
+                  type="button"
+                  class="dot"
+                  data-slider-dot="slider-tisam"
+                  data-slide-index="3"
+                  aria-label="View CODAvision viewer screenshot"
+                ></button>
+              </div>
+            </div>
+
+            <div class="card-content card-content-lead">
+              <div class="card-kicker">Flagship Research · Kiemen Lab</div>
+              <h3>
+                <a
+                  href="https://www.biorxiv.org/content/10.64898/2026.10.16.759688v1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                  >tisam_wsi_segmentation</a
+                >
+              </h3>
+              <p>
+                Data-efficient whole-slide histopathology segmentation framework fusing
+                frozen <strong>SAM3</strong> spatial features and
+                <strong>UNI2-h</strong> pathology representations through multiscale
+                spatially gated fusion and a trainable query decoder. Built to replace
+                DeepLabV3+ in CODA while staying compatible with downstream 3D tissue
+                reconstruction and integrated directly into CODAvision.
+              </p>
+
+              <dl class="metric-strip">
+                <div class="metric-item">
+                  <dt>5-WSI Pancreas</dt>
+                  <dd>93.3% F1</dd>
+                </div>
+                <div class="metric-item">
+                  <dt>BEETLE Test</dt>
+                  <dd>89.2% Dice</dd>
+                </div>
+                <div class="metric-item">
+                  <dt>MegaMouse</dt>
+                  <dd>52 classes</dd>
+                </div>
+                <div class="metric-item">
+                  <dt>Scanners</dt>
+                  <dd>8 tested</dd>
+                </div>
+              </dl>
+
+              <div class="card-links-light">
+                <a
+                  href="https://www.biorxiv.org/content/10.64898/2026.10.16.759688v1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="card-link-btn card-link-btn-primary"
+                  >bioRxiv Preprint ↗</a
+                >
+                <a
+                  href="https://github.com/Kiemen-Lab/tisam"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="card-link-btn"
+                  >GitHub Code ↗</a
+                >
+                <a
+                  href="https://github.com/Kiemen-Lab/CODAvision"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="card-link-btn"
+                  >CODAvision ↗</a
+                >
+              </div>
+
+              <div class="tags">
+                <span class="tag">PyTorch</span>
+                <span class="tag">SAM3</span>
+                <span class="tag">UNI2-h</span>
+                <span class="tag">Whole-Slide Imaging</span>
+                <span class="tag">Computational Pathology</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Remaining 4 Featured Visual Cards in 2x2 Grid -->
+          <div class="projects-grid">
+            <!-- Card 2: IncontiMend -->
+            <article class="project-card scroll-reveal">
+              <div class="slider" id="slider-incontimend" data-slider>
+                <div class="slides-container">
+                  <div class="slide fade">
+                    <img
+                      src="assets/dt/poster.png"
+                      alt="IncontiMend JHU BME Design Day poster"
+                      data-lightbox-caption="IncontiMend Design Day poster (JHU BME Advanced Design Team 25)."
+                    />
+                  </div>
+                  <div class="slide fade">
+                    <img
+                      src="assets/dt/team.jpg"
+                      alt="IncontiMend design team photo"
+                      data-lightbox-caption="IncontiMend multidisciplinary student design team at Johns Hopkins BME."
+                    />
+                  </div>
+                  <div class="slide fade">
+                    <img
+                      src="assets/dt/mosaic.png"
+                      alt="IncontiMend team mosaic"
+                      data-lightbox-caption="IncontiMend prototyping and clinical collaboration highlights."
+                    />
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  class="slider-arrow prev"
+                  data-slider-prev="slider-incontimend"
+                  aria-label="Previous IncontiMend image"
+                >
+                  &#10094;
+                </button>
+                <button
+                  type="button"
+                  class="slider-arrow next"
+                  data-slider-next="slider-incontimend"
+                  aria-label="Next IncontiMend image"
+                >
+                  &#10095;
+                </button>
+                <div class="dots-container" role="tablist" aria-label="IncontiMend images">
+                  <button
+                    type="button"
+                    class="dot"
+                    data-slider-dot="slider-incontimend"
+                    data-slide-index="1"
+                    aria-label="View Design Day poster"
+                  ></button>
+                  <button
+                    type="button"
+                    class="dot"
+                    data-slider-dot="slider-incontimend"
+                    data-slide-index="2"
+                    aria-label="View team photo"
+                  ></button>
+                  <button
+                    type="button"
+                    class="dot"
+                    data-slider-dot="slider-incontimend"
+                    data-slide-index="3"
+                    aria-label="View team mosaic"
+                  ></button>
+                </div>
+              </div>
+              <div class="card-content">
+                <div class="card-kicker">Medical Device · Oct 2023 – May 2025</div>
+                <h3>
+                  <a
+                    href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11399061/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                    >incontimend_design_team</a
+                  >
+                </h3>
+                <p>
+                  Discreet mechanical device for male stress urinary incontinence built with
+                  JHU clinicians and a local seamstress. Prototyped 5 pressure-system
+                  designs in Fusion 360, tested 10+ fabrics, and co-authored a patent review
+                  in <em>Translational Andrology and Urology</em>.
+                </p>
+                <div class="tags">
+                  <span class="tag">Fusion 360</span>
+                  <span class="tag">3D Printing</span>
+                  <span class="tag">Fabric Prototyping</span>
+                  <span class="tag">Patent Review</span>
+                  <span class="tag">Medical Devices</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3: YoClaw -->
+            <article class="project-card scroll-reveal">
+              <div class="slider" id="slider-yoclaw" data-slider>
+                <div class="slides-container">
+                  <div class="slide fade">
+                    <img
+                      src="assets/yoclaw_arxiv.png"
+                      alt="YoClaw Telegram LLM agent arXiv workflow demo"
+                      data-lightbox-caption="YoClaw: Rust Telegram-first LLM agent querying arXiv with persistent semantic memory."
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="card-content">
+                <div class="card-kicker">AI Agent · Rust</div>
+                <h3>
+                  <a
+                    href="https://github.com/zydtiger/yoclaw"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                    >yoclaw_agent</a
+                  >
+                </h3>
+                <p>
+                  Telegram-first LLM agent written in Rust with OpenAI-compatible chat and
+                  embedding backends, built-in tool calling, a persistent scheduled task
+                  queue, and semantic memory stored in SQLite with <code>sqlite-vec</code>.
+                </p>
+                <div class="tags">
+                  <span class="tag">Rust</span>
+                  <span class="tag">LLM Agent</span>
+                  <span class="tag">SQLite</span>
+                  <span class="tag">sqlite-vec</span>
+                  <span class="tag">RAG</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 4: B-Player -->
+            <article class="project-card scroll-reveal">
+              <div class="slider" id="slider-bplayer" data-slider>
+                <div class="slides-container">
+                  <div class="slide fade">
+                    <img
+                      src="https://raw.githubusercontent.com/zydtiger/b-player/v0.1.0/demo/0.1.0/library.png"
+                      alt="B-Player desktop library view"
+                      loading="lazy"
+                      data-lightbox-caption="B-Player: local library view with metadata indexing."
+                    />
+                  </div>
+                  <div class="slide fade">
+                    <img
+                      src="https://raw.githubusercontent.com/zydtiger/b-player/v0.1.0/demo/0.1.0/playlist.png"
+                      alt="B-Player playlist gallery"
+                      loading="lazy"
+                      data-lightbox-caption="B-Player: playlist gallery and smart playlist management."
+                    />
+                  </div>
+                  <div class="slide fade">
+                    <img
+                      src="https://raw.githubusercontent.com/zydtiger/b-player/v0.1.0/demo/0.1.0/queue.png"
+                      alt="B-Player play queue view"
+                      loading="lazy"
+                      data-lightbox-caption="B-Player: interactive playback queue."
+                    />
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  class="slider-arrow prev"
+                  data-slider-prev="slider-bplayer"
+                  aria-label="Previous B-Player screenshot"
+                >
+                  &#10094;
+                </button>
+                <button
+                  type="button"
+                  class="slider-arrow next"
+                  data-slider-next="slider-bplayer"
+                  aria-label="Next B-Player screenshot"
+                >
+                  &#10095;
+                </button>
+                <div class="dots-container" role="tablist" aria-label="B-Player screenshots">
+                  <button
+                    type="button"
+                    class="dot"
+                    data-slider-dot="slider-bplayer"
+                    data-slide-index="1"
+                    aria-label="View library screenshot"
+                  ></button>
+                  <button
+                    type="button"
+                    class="dot"
+                    data-slider-dot="slider-bplayer"
+                    data-slide-index="2"
+                    aria-label="View playlist screenshot"
+                  ></button>
+                  <button
+                    type="button"
+                    class="dot"
+                    data-slider-dot="slider-bplayer"
+                    data-slide-index="3"
+                    aria-label="View queue screenshot"
+                  ></button>
+                </div>
+              </div>
+              <div class="card-content">
+                <div class="card-kicker">Desktop App · TypeScript</div>
+                <h3>
+                  <a
+                    href="https://github.com/zydtiger/b-player"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                    >b_player</a
+                  >
+                </h3>
+                <p>
+                  Cross-platform desktop music player with local SQLite library management,
+                  grid/list views, smart playlists, queue management, and seamless audio
+                  importing from web sources via <code>yt-dlp</code>.
+                </p>
+                <div class="tags">
+                  <span class="tag">Electron</span>
+                  <span class="tag">React</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">Redux Toolkit</span>
+                  <span class="tag">SQLite</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 5: LearnForge -->
+            <article class="project-card scroll-reveal">
+              <div class="slider" id="slider-learnforge" data-slider>
+                <div class="slides-container">
+                  <div class="slide fade">
+                    <img
+                      src="https://raw.githubusercontent.com/zydtiger/LearnForge/dev/.github/tree-view-demo.png"
+                      alt="LearnForge interactive skill tree view"
+                      loading="lazy"
+                      data-lightbox-caption="LearnForge: interactive skill-tree goal visualization."
+                    />
+                  </div>
+                  <div class="slide fade">
+                    <img
+                      src="https://raw.githubusercontent.com/zydtiger/LearnForge/dev/.github/list-view-demo.png"
+                      alt="LearnForge list view"
+                      loading="lazy"
+                      data-lightbox-caption="LearnForge: category-filtered goal list view."
+                    />
+                  </div>
+                  <div class="slide fade">
+                    <img
+                      src="https://raw.githubusercontent.com/zydtiger/LearnForge/dev/.github/note-view-demo.png"
+                      alt="LearnForge markdown note editor"
+                      loading="lazy"
+                      data-lightbox-caption="LearnForge: integrated markdown progress logging."
+                    />
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  class="slider-arrow prev"
+                  data-slider-prev="slider-learnforge"
+                  aria-label="Previous LearnForge screenshot"
+                >
+                  &#10094;
+                </button>
+                <button
+                  type="button"
+                  class="slider-arrow next"
+                  data-slider-next="slider-learnforge"
+                  aria-label="Next LearnForge screenshot"
+                >
+                  &#10095;
+                </button>
+                <div class="dots-container" role="tablist" aria-label="LearnForge screenshots">
+                  <button
+                    type="button"
+                    class="dot"
+                    data-slider-dot="slider-learnforge"
+                    data-slide-index="1"
+                    aria-label="View skill tree screenshot"
+                  ></button>
+                  <button
+                    type="button"
+                    class="dot"
+                    data-slider-dot="slider-learnforge"
+                    data-slide-index="2"
+                    aria-label="View list view screenshot"
+                  ></button>
+                  <button
+                    type="button"
+                    class="dot"
+                    data-slider-dot="slider-learnforge"
+                    data-slide-index="3"
+                    aria-label="View note view screenshot"
+                  ></button>
+                </div>
+              </div>
+              <div class="card-content">
+                <div class="card-kicker">Desktop App · Tauri</div>
+                <h3>
+                  <a
+                    href="https://github.com/zydtiger/LearnForge"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                    >learnforge</a
+                  >
+                </h3>
+                <p>
+                  Desktop learning goal management and logging application with an
+                  interactive skill-tree interface, markdown study notes, and category-based
+                  skill progression tracking.
+                </p>
+                <div class="tags">
+                  <span class="tag">Tauri</span>
+                  <span class="tag">React</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">Vite</span>
+                  <span class="tag">Ant Design</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tier B: Open-Source ML Infra & Systems Tooling -->
+          <div class="oss-block">
+            <div class="oss-header scroll-reveal">
+              <div>
+                <h2 class="code-title code-title-sub">
+                  <span class="prompt">$</span> open_source_systems
+                </h2>
+                <p class="section-subtitle">
+                  Reproducible ML training infrastructure, research workflows, and systems
+                  CLIs built in Python, Rust, and Go.
+                </p>
+              </div>
+              <div class="filter-group" role="group" aria-label="Filter open-source repositories">
+                <button
+                  type="button"
+                  class="filter-btn active"
+                  data-filter="all"
+                  aria-pressed="true"
+                >
+                  --all
+                </button>
+                <button
+                  type="button"
+                  class="filter-btn"
+                  data-filter="ml_research"
+                  aria-pressed="false"
+                >
+                  --ml-research
+                </button>
+                <button
+                  type="button"
+                  class="filter-btn"
+                  data-filter="systems_cli"
+                  aria-pressed="false"
+                >
+                  --systems-cli
+                </button>
+              </div>
+            </div>
+
+            <div class="oss-grid" id="ossGrid">
+              <article class="surface-card oss-card scroll-reveal" data-category="ml_research">
+                <div class="oss-card-top">
+                  <h3 class="oss-title">
+                    <a
+                      href="https://github.com/zydtiger/mammoth"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="oss-link"
+                      >mammoth</a
+                    >
+                  </h3>
+                  <span class="lang-badge"
+                    ><span class="lang-dot lang-python" aria-hidden="true"></span>Python</span
+                  >
+                </div>
+                <p class="oss-desc">
+                  Project-independent AI training infrastructure with serial workflow
+                  orchestration, seekable Zstandard (<code>.jsonl.zst</code>) event logging,
+                  live monitoring, and reusable PyTorch training loops.
+                </p>
+                <div class="oss-tags">
+                  <span class="oss-tag">PyTorch</span>
+                  <span class="oss-tag">GPU Queue</span>
+                  <span class="oss-tag">Zstandard</span>
+                </div>
+              </article>
+
+              <article class="surface-card oss-card scroll-reveal" data-category="ml_research">
+                <div class="oss-card-top">
+                  <h3 class="oss-title">
+                    <a
+                      href="https://github.com/zydtiger/papers-cli"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="oss-link"
+                      >papers-cli</a
+                    >
+                  </h3>
+                  <span class="lang-badge"
+                    ><span class="lang-dot lang-python" aria-hidden="true"></span>Python</span
+                  >
+                </div>
+                <p class="oss-desc">
+                  Local-first CLI for discovering metadata, downloading official full text,
+                  and maintaining verifiable paper collections across arXiv, bioRxiv,
+                  Crossref, PubMed, and PMC.
+                </p>
+                <div class="oss-tags">
+                  <span class="oss-tag">bioRxiv</span>
+                  <span class="oss-tag">PubMed</span>
+                  <span class="oss-tag">CLI</span>
+                </div>
+              </article>
+
+              <article class="surface-card oss-card scroll-reveal" data-category="ml_research">
+                <div class="oss-card-top">
+                  <h3 class="oss-title">
+                    <a
+                      href="https://github.com/zydtiger/image-studio"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="oss-link"
+                      >image-studio</a
+                    >
+                  </h3>
+                  <span class="lang-badge"
+                    ><span class="lang-dot lang-python" aria-hidden="true"></span>Python</span
+                  >
+                </div>
+                <p class="oss-desc">
+                  Local GPU WebUI for Hugging Face model discovery, downloading, and
+                  text-to-image generation with Diffusers on self-hosted NVIDIA hardware.
+                </p>
+                <div class="oss-tags">
+                  <span class="oss-tag">Diffusers</span>
+                  <span class="oss-tag">Hugging Face</span>
+                  <span class="oss-tag">CUDA</span>
+                </div>
+              </article>
+
+              <article class="surface-card oss-card scroll-reveal" data-category="systems_cli">
+                <div class="oss-card-top">
+                  <h3 class="oss-title">
+                    <a
+                      href="https://github.com/zydtiger/codex-model-router"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="oss-link"
+                      >codex-model-router</a
+                    >
+                  </h3>
+                  <span class="lang-badge"
+                    ><span class="lang-dot lang-go" aria-hidden="true"></span>Go</span
+                  >
+                </div>
+                <p class="oss-desc">
+                  Loopback proxy and catalog generator bridging native and self-hosted
+                  Responses API models with SSE streaming, credential isolation, and
+                  on-demand tool schema loading.
+                </p>
+                <div class="oss-tags">
+                  <span class="oss-tag">Proxy</span>
+                  <span class="oss-tag">SSE</span>
+                  <span class="oss-tag">MCP</span>
+                </div>
+              </article>
+
+              <article class="surface-card oss-card scroll-reveal" data-category="systems_cli">
+                <div class="oss-card-top">
+                  <h3 class="oss-title">
+                    <a
+                      href="https://github.com/zydtiger/automationctl"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="oss-link"
+                      >automationctl</a
+                    >
+                  </h3>
+                  <span class="lang-badge"
+                    ><span class="lang-dot lang-python" aria-hidden="true"></span>Python</span
+                  >
+                </div>
+                <p class="oss-desc">
+                  Declarative, agent-neutral automation runner compiling self-contained TOML
+                  task specs into Linux <code>systemd</code> and macOS
+                  <code>launchd</code> units with locks and timeouts.
+                </p>
+                <div class="oss-tags">
+                  <span class="oss-tag">systemd</span>
+                  <span class="oss-tag">launchd</span>
+                  <span class="oss-tag">Scheduling</span>
+                </div>
+              </article>
+
+              <article class="surface-card oss-card scroll-reveal" data-category="systems_cli">
+                <div class="oss-card-top">
+                  <h3 class="oss-title">
+                    <a
+                      href="https://github.com/zydtiger/skillctl"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="oss-link"
+                      >skillctl</a
+                    >
+                  </h3>
+                  <span class="lang-badge"
+                    ><span class="lang-dot lang-rust" aria-hidden="true"></span>Rust</span
+                  >
+                </div>
+                <p class="oss-desc">
+                  Reproducible lockfile-based package manager for
+                  <code>.agents/skills</code> using Git-pinned snapshots, ownership modes,
+                  and POSIX tree-digest integrity checks.
+                </p>
+                <div class="oss-tags">
+                  <span class="oss-tag">Lockfile</span>
+                  <span class="oss-tag">Reproducibility</span>
+                  <span class="oss-tag">CLI</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <footer class="footer">
-      <div class="container">
-        <p>&copy; 2026 zydtiger. Built with &lt;3 and Code.</p>
+      <div class="container footer-inner">
+        <p>&copy; 2026 Zhiyuan &ldquo;Tiger&rdquo; Ding (zydtiger)</p>
+        <div class="footer-links">
+          <a href="assets/ZhiyuanDing_resume.pdf" target="_blank" rel="noopener noreferrer"
+            >Resume</a
+          >
+          <a
+            href="https://scholar.google.com/citations?user=LairoR8AAAAJ"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Scholar</a
+          >
+          <a href="https://github.com/zydtiger" target="_blank" rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a href="mailto:zding27@jh.edu">zding27@jh.edu</a>
+        </div>
       </div>
     </footer>
+
+    <!-- Lightbox Modal for Inspecting Figures -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightboxCaption"
+      hidden
+    >
+      <button
+        type="button"
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Close full-size figure"
+      >
+        &times;
+      </button>
+      <figure class="lightbox-figure">
+        <img src="" alt="" id="lightboxImage" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+    </div>
 
     <script src="index.js"></script>
   </body>

@@ -1,82 +1,164 @@
 <model_role>
-  You are a Senior Frontend Engineer specialized in Creative UI/UX
+  You are a Senior Frontend Engineer specialized in Academic &amp; Systems Engineering Portfolios
 </model_role>
 
 <task>
-  Develop a responsive, single-page personal portfolio website.
+  Redesign and expand the responsive, single-page personal website (zydtiger.github.io) to serve two primary audiences:
+  1. PhD admissions committees and faculty in computational pathology, biomedical AI, bioengineering, and computer science.
+  2. Technical collaborators reviewing open-source ML infrastructure, research tooling, and systems engineering work.
 
-  Section 1: Hero / Intro
-  - Layout: Centered or split layout.
-  - Elements: Round rect profile picture (placeholder), Name (H1), Brief Bio (short paragraph).
-  - Socials: LinkedIn button/link styled as a terminal command.
+  Navigation Bar (Sticky):
+  - Brand logo: `&lt;zydtiger /&gt;` linking to `#hero`.
+  - Quick anchor links in snake_case code style: `$ about`, `$ publications`, `$ experience`, `$ projects`.
+  - Clean mobile responsiveness (compact horizontal wrap or concise labels, no JS-heavy drawer needed).
 
-  Section 2: Project Highlights
-  - Layout: Grid of cards.
-  - Card Design: White background cards with soft shadows, contrasting against the page background.
-  - Content: Title, Description, Tech Stack tags.
-  - Interactive Element: Image Carousel/Slider within the card for project screenshots.
-    - Navigation: Left/right arrow buttons and dot indicators at the bottom
-    - Arrow Buttons: Dark slate background (rgba(15, 23, 42, 0.7)), blue icons (#3b82f6), rounded square (8px border-radius), positioned at left/right edges
-    - Dot Indicators: 8px circles with blue theme (rgba(59, 130, 246, 0.4) background, blue border), active dot scales 1.5x with glow effect
-    - Behavior: Wraps around (last slide → first, first → last)
+  Section 1: Hero / About (`#hero`)
+  - Layout: Centered or balanced split layout on desktop, stacked on mobile.
+  - Elements:
+    - Rounded-rectangle profile picture (`assets/headshot.jpg`, 12px border-radius, primary accent frame).
+    - Code-styled Eyebrow/Prompt: `$ who_am_i`
+    - Primary Name (H1): `Zhiyuan (Tiger) Ding`
+    - Subtitle / Affiliation: `B.S./M.S. Candidate in Biomedical Engineering (CS Minor), Johns Hopkins University · Kiemen Lab`
+    - Concise Academic Positioning Bio:
+      - Computational pathology &amp; multimodal biomedical AI researcher focusing on foundation models, data-efficient whole-slide image segmentation, and cross-scanner generalization for precision oncology.
+      - Systems-oriented engineer building reproducible ML training infrastructure, research tooling, and native/CLI software in Python, Rust, Go, and TypeScript.
+    - Research Interest Pills: `Computational Pathology`, `Multimodal Biomedical AI`, `Foundation Models`, `Whole-Slide Imaging`, `ML Infrastructure`
+  - Terminal-Styled Primary Links:
+    - Resume PDF: `assets/ZhiyuanDing_resume.pdf` (`open --file resume.pdf`, opens in new tab; tracked via Git LFS and deployed via GitHub Actions with `lfs: true`)
+    - Google Scholar: `https://scholar.google.com/citations?user=LairoR8AAAAJ` (`view --profile scholar`)
+    - GitHub: `https://github.com/zydtiger` (`open --org github`)
+    - LinkedIn: `https://linkedin.com/in/tigerding` (`connect --network linkedin`)
+    - Email: `mailto:zding27@jh.edu` (`mail --to zding27@jh.edu`)
 
-  Card 2: Male Incontinence Solution
-  - Project: Incontimend - Novel integrated solution for male incontinence.
-  - Description: Developed novel medical device for male stress urinary incontinence by partnering with clinicians and a local seamstress. Prototyping 5 pressure system designs with Fusion 360, testing 10+ fabrics including bamboo and spandex. Published patent review on Translational Andrology and Urology.
-  - Tech Stack: 3D Printing, Fusion 360, Fabric Prototyping, Patent Research, FDA Compliance
+  Section 2: Publications &amp; Preprints (`#publications`)
+  - Heading: `$ publications`
+  - Layout: Vertical stack of clean dark-slate surface cards with clear hierarchy (Title, Authors with `Ding, Z.` bolded, Venue/Year, Status Badge, concise verified summary, and pill action links).
+  - Entry 1 (Co-first Preprint):
+    - Title: TiSAM: fusing spatial and histopathology foundation models for whole-slide image segmentation
+    - Authors: **Ding, Z.\***, Dequiedt, L.\*, Forjaz, M., et al. (2026). (*Co-first authors)
+    - Venue &amp; Status: bioRxiv v1 (Preprint · Under Review at Nature Communications)
+    - Summary: Fuses frozen SAM3 spatial and UNI2-h pathology encoders via multiscale spatially gated fusion and a query-based decoder; achieves 93.3% macro-F1 on held-out human pancreas with 5 annotated training WSIs (vs. 86.1% DeepLabV3+), 89.18% overall / 80.41% macro-Dice on hidden-label BEETLE, and 88.6% class-balanced accuracy on 52-class MegaMouse; integrated into CODAvision.
+    - Links:
+      - bioRxiv: https://www.biorxiv.org/content/10.64898/2026.10.16.759688v1
+      - Code: https://github.com/Kiemen-Lab/tisam
+      - CODAvision: https://github.com/Kiemen-Lab/CODAvision
+  - Entry 2 (Peer-Reviewed):
+    - Title: Narrative patent review of penile clamp, artificial urinary sphincter, and sling innovation in the management of male stress urinary incontinence
+    - Authors: Sadlowski, A. J., Shaik, A. S., Chen, C. Y., Liu, C., Wu, E. Y., Chan, C. H. R., Goyal, T., **Ding, Z.**, &amp; Cohen, A. J. (2024).
+    - Venue &amp; Status: Translational Andrology and Urology, 13(8), 1602–1617 (Peer-Reviewed)
+    - Links:
+      - PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11399061/
+
+  Section 3: Research, Engineering &amp; Education (`#experience`)
+  - Heading: `$ experience`
+  - Layout: Structured two-part layout or concise timeline (Education summary card + chronological Research &amp; Industry Experience entries with monospace date column).
+  - Education:
+    - Johns Hopkins University (Baltimore, MD) — 3+1 B.S. &amp; M.S. Candidate in Biomedical Engineering (Focus: Biomedical Data Science), Minor in Computer Science · Expected May 2027 · GPA 3.84, Dean's List.
+  - Experience Entries:
+    1. Kiemen Lab, JHU School of Medicine — Research Assistant (PI: Ashley L. Kiemen) | Jun 2024 – Present
+       - Initiated and built TiSAM for data-efficient multiscale WSI segmentation, led ablations and cross-scanner evaluation across 8 slide scanners, and integrated TiSAM into CODAvision.
+       - Annotated pancreatic tissue and cancer precursors in ImageScope to produce pixel-wise CODA supervision.
+    2. Intuitive-Fosun R&amp;D — Software Engineer Intern (Shanghai) | Jul 2025 – Aug 2025
+       - Adapted SAM2 for surgical-instrument instance segmentation and tracking in laparoscopic video under overlap and occlusion using confidence-aware memory updates and adaptive frame sampling.
+    3. Leo Cancer Care Inc. R&amp;D — Software Engineer Intern (Middleton, WI) | Jun 2024 – Aug 2024
+       - Increased CT scanner ring-to-reconstruction throughput from ~20 to 200 Mbps, contributed to beam-hardening calibration for the Marie CT system, and built Python PLC diagnostics, REST services, and a PyQt control UI.
+    4. JHU IT Department (Semester.ly) — Full-Stack Software Developer | Feb 2024 – Present
+       - Modernizing Semester.ly with Django, React, TypeScript, and PostgreSQL alongside automated testing and CI/CD on Azure and Docker.
+
+  Section 4: Project Highlights (`#projects`)
+  - Heading: `$ project_highlights`
+  - Two-tier presentation so visual research/app projects shine with crisp carousels and CLI/infrastructure repos present authentically without fake placeholder images.
+
+  Tier A: Featured Visual Projects (Grid of white high-contrast cards so microscopy, diagrams, and UI screenshots read clearly; styled card title links; accessible button-based carousel controls; `object-fit: contain` for scientific figures/diagrams so labels are never cropped).
+
+  Card 1: TiSAM (Replaces old broken placeholder card)
+  - Project: tisam_wsi_segmentation
+  - Display Title: TiSAM — Whole-Slide Tissue Segmentation
+  - Description: Data-efficient histopathology segmentation framework combining frozen SAM3 spatial features and UNI2-h pathology features through multiscale spatially gated fusion and a query-based decoder. Evaluated on human pancreas (5-WSI low-data regime), 52-class MegaMouse, four public benchmarks, and 8-scanner consistency; integrated into CODAvision.
+  - Tech Stack: PyTorch, SAM3, UNI2-h, WSI, Computational Pathology, CODAvision
+  - Images (web-optimized assets copied from manuscript upon approval):
+    - Architecture diagram: assets/tisam/architecture.png
+    - MegaMouse segmentation mosaic: assets/tisam/megamouse_mosaic.png
+    - CODAvision integration UI: assets/tisam/codavision_viewer.png
+  - Links:
+    - bioRxiv: https://www.biorxiv.org/content/10.64898/2026.10.16.759688v1
+    - Code: https://github.com/Kiemen-Lab/tisam
+    - CODAvision: https://github.com/Kiemen-Lab/CODAvision
+
+  Card 2: IncontiMend
+  - Project: incontimend_design_team
+  - Display Title: IncontiMend — Medical Device Design
+  - Description: Developed a discreet mechanical solution for male stress urinary incontinence with clinicians and a local seamstress through JHU BME Design Team. Prototyped 5 pressure-system designs in Fusion 360, tested 10+ fabrics, and co-authored a patent review in Translational Andrology and Urology.
+  - Tech Stack: Fusion 360, 3D Printing, Fabric Prototyping, Patent Research, Medical Devices
   - Images:
     - Design day poster: assets/dt/poster.png
-    - Team members professional photo: assets/dt/team.jpg
-    - Mosaic of team members: assets/dt/mosaic.png
+    - Team members photo: assets/dt/team.jpg
+    - Team mosaic: assets/dt/mosaic.png
   - Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC11399061/
 
-  Card 3: B-Player
-  - Project: B-Player - Desktop Music Player
-  - Description: Music player based on Bilibili — A modern desktop music player with library management, playlist support, and seamless music importing from web sources
-  - Tech Stack: Electron, React, TypeScript, Redux Toolkit, SQLite, yt-dlp, Tailwind CSS, Vite
-  - Images: Load from https://github.com/zydtiger/b-player raw repository (v0.1.0 tag):
+  Card 3: YoClaw
+  - Project: yoclaw_agent
+  - Display Title: YoClaw — Rust LLM Agent
+  - Description: Telegram-first LLM agent written in Rust supporting OpenAI-compatible chat and embedding backends, tool calling, a persistent scheduled task queue, and semantic memory backed by SQLite and sqlite-vec.
+  - Tech Stack: Rust, AI Agent, SQLite, sqlite-vec, RAG, Telegram
+  - Images:
+    - ArXiv preview: assets/yoclaw_arxiv.png
+  - Link: https://github.com/zydtiger/yoclaw
+
+  Card 4: B-Player
+  - Project: b_player
+  - Display Title: B-Player — Desktop Music Player
+  - Description: Cross-platform desktop music player with local library management, smart playlists, queue controls, and web audio importing via yt-dlp.
+  - Tech Stack: Electron, React, TypeScript, Redux Toolkit, SQLite, Tailwind CSS
+  - Images:
     - Library View: https://raw.githubusercontent.com/zydtiger/b-player/v0.1.0/demo/0.1.0/library.png
     - Playlist Gallery: https://raw.githubusercontent.com/zydtiger/b-player/v0.1.0/demo/0.1.0/playlist.png
     - Play Queue: https://raw.githubusercontent.com/zydtiger/b-player/v0.1.0/demo/0.1.0/queue.png
   - Link: https://github.com/zydtiger/b-player
 
-  Card 4: Knowledge Tree Tauri App
-  - Project: LearnForge - Learning Goal Management and Logging App
-  - Description: A comprehensive app for managing and tracking learning goals with a captivating "skill tree" interface. Features goal management, progress logging with markdown support, and category-based organization for skills across different domains.
-  - Tech Stack: Tauri, React, TypeScript, Vite, Ant Design, Electron
-  - Images: Load from https://github.com/zydtiger/LearnForge raw repository:
+  Card 5: LearnForge
+  - Project: learnforge
+  - Display Title: LearnForge — Skill-Tree Goal Tracker
+  - Description: Desktop learning goal manager featuring an interactive skill-tree view, markdown progress logging, and category-based organization.
+  - Tech Stack: Tauri, React, TypeScript, Vite, Ant Design
+  - Images:
     - Tree View Demo: https://raw.githubusercontent.com/zydtiger/LearnForge/dev/.github/tree-view-demo.png
     - List View Demo: https://raw.githubusercontent.com/zydtiger/LearnForge/dev/.github/list-view-demo.png
     - Note View Demo: https://raw.githubusercontent.com/zydtiger/LearnForge/dev/.github/note-view-demo.png
   - Link: https://github.com/zydtiger/LearnForge
 
-  Card 5: YoClaw
-  - Project: yoclaw_agent
-  - Description: Telegram-first LLM agent written in Rust with OpenAI-compatible chat and embedding backends, tool calling, a persistent task queue, and semantic memory stored in SQLite with sqlite-vec.
-  - Tech Stack: AI Agent, Skill, Automation, Integration, Bot
-  - Images:
-    - ArXiv Preview: assets/yoclaw_arxiv.png
-  - Link: https://github.com/zydtiger/yoclaw
+  Tier B: Open-Source ML Infrastructure &amp; Systems Tooling (`$ open_source_systems`)
+  - Layout: Compact 3-column (responsive) grid of dark-slate terminal-styled cards with language indicator dot, repo name link, concise engineering summary, and subtle tag pills. Optional lightweight filter tabs (`all`, `ml_research`, `systems_cli`).
+  - Selected Public Repositories (6 balanced cards):
+    1. mammoth (Python) — Project-independent AI training infrastructure with serial workflow orchestration, seekable Zstandard (`.jsonl.zst`) structured logging, live monitoring, and reusable PyTorch training loops. https://github.com/zydtiger/mammoth
+    2. papers-cli (Python) — Local-first scholarly paper CLI for searching, downloading, and verifying full text across arXiv, bioRxiv, Crossref, PubMed, and PMC. https://github.com/zydtiger/papers-cli
+    3. codex-model-router (Go) — Loopback proxy and model catalog generator routing native and self-hosted Responses API models with SSE streaming and on-demand tool schema loading. https://github.com/zydtiger/codex-model-router
+    4. automationctl (Python) — Declarative, agent-neutral automation runner compiling self-contained task specs to Linux systemd and macOS launchd units with locks and timeouts. https://github.com/zydtiger/automationctl
+    5. skillctl (Rust) — Reproducible lockfile-based manager for `.agents/skills` using Git-pinned snapshots and POSIX file-mode digest verification. https://github.com/zydtiger/skillctl
+    6. image-studio (Python) — Local GPU WebUI for Hugging Face model discovery and text-to-image generation with Diffusers. https://github.com/zydtiger/image-studio
+  - Note on `hyperliquid-cli`: Removed from portfolio to keep focus aligned with biomedical AI research and systems infrastructure.
 
-  Card 6: Hyperliquid CLI
-  - Project: hyperliquid_cli
-  - Description: Comprehensive Hyperliquid trading system with both CLI and REST API interfaces for executing smart orders, monitoring positions and balances, and managing trading workflows through an interactive terminal experience.
-  - Tech Stack: CLI, TUI, Trading Tools
-  - Images:
-    - PnL TUI Demo: assets/pnl_tui.png
-  - Link: https://github.com/zydtiger/hyperliquid-cli
-
-  Design System ("Code-like" Theme):
-  - Typography: 'Maple Mono' as the primary font for headings, UI elements, and code snippets. Sans-serif fallback.
-  - Headings: Prefixed with a primary-colored '$' and formatted in snake_case (e.g., `$ about_me`, `$ my_projects`).
-  - Background: Deep blue/purple gradient (e.g., mimicking a dark mode IDE theme or terminal background).
-  - Animations: Smooth scroll reveal animations for sections. Hover effects on cards (scale or border highlight).
+  Design System ("Academic Code / Terminal" Theme):
+  - Typography:
+    - `'Maple Mono'` for code-styled headings (`$ section_name`), navigation, terminal buttons, dates, language badges, and tags.
+    - Clean sans-serif (`Inter` / system-ui fallback) for multi-line academic prose (publications, experience bullets, project descriptions) for crisp readability.
+  - Palette:
+    - Background: Deep slate-to-navy gradient (`#0b1120` to `#172554`) with subtle grid/radial depth.
+    - Primary accent: Bright blue (`#3b82f6` / `#60a5fa` on dark surfaces for WCAG AA contrast).
+    - Surface cards (Publications, Experience, Open-Source Systems): Translucent dark slate (`rgba(15, 23, 42, 0.72)`) with crisp hairline border (`rgba(148, 163, 184, 0.2)`).
+    - Featured visual cards: Clean white (`#ffffff`) with dark slate text (`#0f172a` / `#475569`) so histology overlays and diagrams have crisp contrast.
+  - Interactions:
+    - Smooth scroll reveal via `IntersectionObserver` (respecting `prefers-reduced-motion`).
+    - Accessible carousel controls using `&lt;button type="button"&gt;` and ARIA labels (no inline `onclick` handlers), keyboard arrow support when focused, and wrap-around navigation.
+    - Category filter buttons for `$ open_source_systems` with `aria-pressed` state.
+    - Styled `.project-link` hover/focus states (fixing the unstyled default link bug).
 </task>
 
 <constraints>
-  - Tech Stack: HTML5, CSS3, Vanilla JavaScript (no heavy frameworks unless necessary).
-  - Responsiveness: Mobile-first approach. Cards should stack on smaller screens.
-  - Accessibility: Semantic HTML tags, proper ARIA labels for the slider, sufficient color contrast.
-  - Assets: Use standard placeholder images (e.g., via placehold.co or simple SVG patterns) if user assets aren't provided.
-  - Code Quality: Clean, commented, and modular CSS/JS.
+  - Tech Stack: Pure HTML5, CSS3, Vanilla JavaScript (zero frameworks or build steps; deploys directly from `dev` branch on GitHub Pages).
+  - Responsiveness: Mobile-first grid and typography scaling; clean stacking below 768px.
+  - Accessibility: Semantic landmarks (`nav`, `header`, `main`, `section`, `article`, `footer`), proper heading hierarchy, `<button>` controls with ARIA labels, visible `:focus-visible` rings, WCAG AA color contrast, `prefers-reduced-motion` support.
+  - SEO &amp; Metadata: Descriptive `<title>`, meta description, and Open Graph tags for Zhiyuan (Tiger) Ding.
+  - Evidence Accuracy: All TiSAM metrics must match the October 19, 2026 bioRxiv v1 preprint; explicitly label TiSAM as a co-first-authored preprint, not a peer-reviewed publication.
+  - Privacy: Do not publish personal phone number or street address.
 </constraints>
